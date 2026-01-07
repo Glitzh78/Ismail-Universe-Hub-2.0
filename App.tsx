@@ -1,8 +1,8 @@
 
 import React, { useState, useMemo } from 'react';
-import { CHARACTERS, TEAMS, SCENES, NOVEL_LORE } from './constants';
-import { AspectRatio, GeneratedImage, Character, Team } from './types';
-import { generateNovelWallpaper } from './services/geminiService';
+import { CHARACTERS, TEAMS, SCENES, NOVEL_LORE } from './constants.tsx';
+import { AspectRatio, GeneratedImage, Character, Team } from './types.ts';
+import { generateNovelWallpaper } from './services/geminiService.ts';
 
 const App: React.FC = () => {
   const [selectedCharId, setSelectedCharId] = useState<string | null>(CHARACTERS[0].id);

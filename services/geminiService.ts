@@ -1,6 +1,6 @@
 
 import { GoogleGenAI } from "@google/genai";
-import { AspectRatio } from "../types";
+import { AspectRatio } from "../types.ts";
 
 export const generateNovelWallpaper = async (
   subject: string,
